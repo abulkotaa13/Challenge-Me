@@ -1,0 +1,31 @@
+body{
+    background-color: #121212;
+    color: #f8f8ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;;
+    flex-direction: column;
+    min-height: 100vh;
+}
+h1 {
+    color: #f8f8ff;
+    font-size: 2.5em;
+    text-align: center;
+    width: 100%;
+}
+
+button {
+    background-color: #0381fe;
+    border-radius: 50px;
+    color: #f8f8ff;
+    border: 2px solid #121212;
+    padding: 20px;
+    font-size: 1.2em;
+}
+
+p {
+    color: #f8f8ff;
+    font-size: 3em;
+    text-align: center;
+    width: 100%;
+}
